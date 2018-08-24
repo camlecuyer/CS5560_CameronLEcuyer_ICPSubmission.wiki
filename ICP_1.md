@@ -1,0 +1,1 @@
+For ICP 1, we were introduced to using Scala with the JetBrains Idea platform, and we covered using GitHub.
