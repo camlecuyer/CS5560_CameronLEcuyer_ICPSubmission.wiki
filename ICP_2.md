@@ -1,0 +1,1 @@
+For ICP 2, we were introduced to CoreNLP in Java using Scala and SBT. We tested some text using the CoreNLP, went over how the code worked, and went over the results produced by the code.
