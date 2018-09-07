@@ -1,5 +1,7 @@
 In ICP 3, we began using the more advanced tools for language processing.
 
+[ICP 3 Code](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/tree/master/ICP_3)
+
 SparkOpenIE - We use this tool to identify triples in the text document we are processing.
 
 This image shows the execution of the OpenIE code, and shows some of the output.
