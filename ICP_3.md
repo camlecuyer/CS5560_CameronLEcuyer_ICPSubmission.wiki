@@ -16,4 +16,5 @@ This image shows the part of speech look up and some of the code.
 This image shows the synonym of the words after the part of speech look up.
 ![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/ICP_3/Results/WordNet%20exec%20lower%20half.jpg)
 
+In the WordNet code, the system looks at each word in the document, and classifies the words as what part of speech the word is. With the part of speech knowledge, the correct synonym can be looked up by the second part of the code.
 [WordNet Output](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/tree/master/ICP_3/WordNetResults)
