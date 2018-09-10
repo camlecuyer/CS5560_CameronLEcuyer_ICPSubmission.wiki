@@ -5,9 +5,14 @@ Professor: Mayanka ChandraShekar
 [MyGitHub](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission)
 
 # Objective
-
+Run basic natural language processing (NLP) and word validation, with statistics for both, on document abstracts, as part of our semester project for our knowledge, discovery, and management class.
 
 # Features
-* 
+* Retrieval of ten abstracts using code
+* Basic NLP tokenization and lemmatization of the abstracts
+* Word validation and medical word validation
 
 # Steps
+## Step 1 - Retrieve the Abstracts
+The abstracts are retrieved using code provided by the teacher. However, I modified the fourth part of the abstract retrieval to make it more complete and efficient, my code is below. [Full Code](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/RetrieveAbstract/src/pubmedabstract/XMLReaderForAbstracts4.java)
+![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/modified%20retrieval%20code.jpg)
