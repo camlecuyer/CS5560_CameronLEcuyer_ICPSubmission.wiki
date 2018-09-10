@@ -18,6 +18,7 @@ The abstracts are retrieved using code provided by the teacher. However, I modif
 ![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/modified%20retrieval%20code.jpg)
 
 ## Step 2 - Tokenization and Lemmatization
-For this step I used the code for CoreNLP, as it provided more accurate parts of speech, and it provided lemmaization, were the WordNet code did not seem to do lemmaization. The code retrieves the word token, the lemmaized word, and returns a count of all the words in the abstract. The first image shows more of the code, while the second image shows the output from running it. [CoreNLP Code](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Lab_1/src/main/java/posMain.java)
+For this step I used the code for CoreNLP, as it provided more accurate parts of speech, and it provided lemmaization, were the WordNet code did not seem to do lemmaization. The code retrieves the word token, the lemmaized word, and returns a count of all the words in the abstract. The first image shows more of the code, while the second image shows the count in the output after running it, and the third image shows the count and a sample of the tokenization and lemmaization. [CoreNLP Code](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Lab_1/src/main/java/posMain.java)
 ![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/modified%20CoreNLP%20code.jpg)
 ![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/tokenization%20code.jpg)
+![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/tokenized%20data.jpg)
