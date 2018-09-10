@@ -22,3 +22,7 @@ For this step I used the code for CoreNLP, as it provided more accurate parts of
 ![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/modified%20CoreNLP%20code.jpg)
 ![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/tokenization%20code.jpg)
 ![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/tokenized%20data.jpg)
+
+## Step 3 - Count the Nouns and Verbs
+From the tokenized and lemmaized data, I ran another piece of code that looked through the data and retrieved and counted any noun or verb. It then saved the counts and the list of unique nouns and verbs to a file. The following image shows the code for that process. [Full code](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Lab_1/src/main/java/posCompact.java)
+![](https://github.com/camlecuyer/CS5560_CameronLEcuyer_ICPSubmission/blob/master/Screenshots/Lab_1/noun%20and%20verb%20count%20code.jpg)
